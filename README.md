@@ -1,3 +1,3 @@
-Abylay Bexultan — Data Science Portfolio
+# Abylay Bexultan — Data Science Portfolio
 
-Portfolio website and project materials. Published with GitHub Pages.
+A static portfolio site with project summaries, notebooks, source data, and reproducible code. The site is published with GitHub Pages from this repository.
